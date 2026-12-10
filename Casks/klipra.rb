@@ -1,9 +1,9 @@
 cask "klipra" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.3.0"
-  sha256 arm:   "f292cde86b2703a989d3e28bfc4e754a8b98ebb0bbefbcbe86a34c9037850bb8",
-         intel: "fdf44f851260cf72fdbde611c372a4fbc1b6f1dcd9b850db7f6e6b0e5ca8ff6b"
+  version "1.4.0"
+  sha256 arm:   "c0f4e4cc0e9b64968763413fc5f1291be914ddbf662b680affe9f180f09d2ec6",
+         intel: "477decbcfa8a14852b019a9490db4def9dbb96b5debaf0b0fe952df7d0f71e4c"
 
   url "https://github.com/sayhia/klipra/releases/download/v#{version}/Klipra-#{version}-macOS-#{arch}.dmg"
   name "Klipra"
